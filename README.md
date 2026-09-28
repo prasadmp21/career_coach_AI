@@ -1,4 +1,4 @@
-# Career Coach AI
+Career Coach AI
 
 Career Coach AI is a Python application that compares the technical skills listed in a resume with the programming languages used in a user's GitHub repositories. It helps users identify inconsistencies between their resume and GitHub profile, making it easier to present an accurate and well-aligned technical portfolio.
 
